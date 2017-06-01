@@ -14,8 +14,10 @@ WebExtension available with some limitations https://bugzilla.mozilla.org/show_b
 
 **Session Manager**
 
-Tim Nguyen: currently possible to restore back/forward tab history and list of closed tabs/windows in a session. https://www.reddit.com/r/firefox/comments/6cncse/beyond_ff56_and_webextensionsonly_what_will_we_do/dhxoelo/
+Tim Nguyen: currently possible to restore back/forward tab history and list of closed tabs/windows in a session. 
+https://www.reddit.com/r/firefox/comments/6cncse/beyond_ff56_and_webextensionsonly_what_will_we_do/dhxoelo/
 
+https://developer.chrome.com/extensions/sessions#method-getRecentlyClosed
 Alternatives: Session Buddy is currently being ported to WE
 
 **NoScript**
